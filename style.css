@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+#game {
+  display: grid;
+  grid-template-columns: repeat(9, 32px);
+  gap: 2px;
+  user-select: none;
+}
+
+button {
+  width: 32px;
+  height: 32px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button.open {
+  background-color: #ddd;
+  cursor: default;
+}
+
+#controls {
+  margin-bottom: 10px;
+}
+
+#controls button {
+  width: 80px;
+  height: 32px;
+  margin-right: 6px;
+  font-size: 14px;
+  text-align: center;
+  white-space: nowrap;
+}
